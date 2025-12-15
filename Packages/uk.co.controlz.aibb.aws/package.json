@@ -1,0 +1,8 @@
+{
+  "name": "uk.co.controlz.aibb.aws",
+  "version": "1.0.0",
+  "displayName": "XRAI AWS Building Blocks",
+  "description": "An AWS Meta AI Building Blocks.",
+  "unity": "2021.3",
+  "dependencies": {}
+}
